@@ -1,0 +1,13 @@
+¿Cuál es el punto más débil de PGP?
+EN su mayoría, su punto débil es la passphrase de la clave privada. Si la contraseña es débil o se filtra, cualquiera sería capaz de acceder.
+
+¿Cuándo es conveniente utilizar solamente cifrado simétrico?
+Es conveniente utilizarlo para datos en reposo. Gestiona también grandes cantidades de datos rápidamente, como bases de datos.
+
+¿En qué consiste el ciclo de vida del desarrollo de software seguro?
+Formación y requisitos: se identifican posibles riesgos y vulnerabilidades y se levantan los requerimientos del software.
+Diseño: se lleva a cabo la arquitectura de seguridad, documentación, etc.
+Implementación: Se implementa el software utilizando estándares de codificación segura y se revisa bien el código
+Verificación: Se realizan pruebas de seguridad y análisis del código
+Lanzamiento y despliegue: Se firma el código (hash)
+Mantenimiento: supervisión continua, actualizaciones, parches, etc.
